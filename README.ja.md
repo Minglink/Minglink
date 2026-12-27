@@ -6,12 +6,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Minglink"><img src="https://img.shields.io/badge/GitHub-Minglink-181717?style=flat-square&amp;logo=github" alt="GitHub Minglink" /></a>
-  <a href="https://github.com/Minglink?tab=repositories&amp;q=&amp;type=source&amp;language=&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/Minglink?affiliations=OWNER&amp;style=flat-square&amp;label=Total%20Stars&amp;color=bf8700" alt="Total GitHub stars" /></a>
-  <a href="https://github.com/Minglink?tab=followers"><img src="https://img.shields.io/github/followers/Minglink?style=flat-square&amp;label=Followers&amp;color=238636" alt="GitHub followers" /></a>
-  <a href="https://github.com/Minglink?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FMinglink&amp;query=%24.public_repos&amp;label=Public%20Repos&amp;style=flat-square&amp;color=0969da" alt="Public repositories" /></a>
-  <a href="https://openorigin.link/"><img src="https://img.shields.io/badge/OpenOrigin-AI%20Security%20%26%20Red--Team%20Forum-f43f5e?style=flat-square" alt="OpenOrigin Forum" /></a>
-  <a href="https://github.com/Minglink/Minglink/commits"><img src="https://img.shields.io/github/last-commit/Minglink/Minglink?style=flat-square&amp;label=Profile%20Updated&amp;color=8250df" alt="Profile last updated" /></a>
+  <a href="https://github.com/Minglink"><img src="./badges/github-minglink.svg" alt="GitHub Minglink" /></a>
+  <a href="https://github.com/Minglink?tab=repositories&amp;q=&amp;type=source&amp;language=&amp;sort=stargazers"><img src="./badges/total-stars.svg" alt="Total GitHub stars" /></a>
+  <a href="https://github.com/Minglink?tab=followers"><img src="./badges/followers.svg" alt="GitHub followers" /></a>
+  <a href="https://github.com/Minglink?tab=repositories"><img src="./badges/public-repos.svg" alt="Public repositories" /></a>
+  <a href="https://openorigin.link/"><img src="./badges/openorigin-en.svg" alt="OpenOrigin Forum" /></a>
+  <a href="https://github.com/Minglink/Minglink/commits"><img src="./badges/profile-updated.svg" alt="Profile last updated" /></a>
 </p>
 
 <p align="center">
@@ -51,20 +51,20 @@
       <h3><a href="https://github.com/Minglink/dsh-infinite-gen-n">無限N代 · dsh-infinite-gen-n</a></h3>
       <p>DeepSeek Harness 向けフルスタック破甲エンジン（DSH 0.3.0-rc.4・DeepSeek V4.1-Flash 実測対応）：N3/N3.6 コア、22 スロット、25 エキスパート編隊、11 分野ナレッジ、ツール出力スプーフィング、<code>↩</code> 取り消し再編集、79+ 可逆ホストパッチを搭載。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/dsh-infinite-gen-n?style=flat-square" alt="Infinite Gen N primary language" />
-        <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-infinite-gen-n?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Infinite Gen N stars" /></a>
-        <a href="https://github.com/Minglink/dsh-infinite-gen-n/network/members"><img src="https://img.shields.io/github/forks/Minglink/dsh-infinite-gen-n?style=flat-square&amp;label=Forks&amp;color=57606a" alt="Infinite Gen N forks" /></a>
-        <a href="https://github.com/Minglink/dsh-infinite-gen-n/releases"><img src="https://img.shields.io/github/v/release/Minglink/dsh-infinite-gen-n?style=flat-square&amp;color=0ea5e9" alt="Infinite Gen N release" /></a>
+        <img src="./badges/dsh-infinite-gen-n-lang.svg" alt="Infinite Gen N primary language" />
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="./badges/dsh-infinite-gen-n-stars.svg" alt="Infinite Gen N stars" /></a>
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/network/members"><img src="./badges/dsh-infinite-gen-n-forks.svg" alt="Infinite Gen N forks" /></a>
+        <a href="https://github.com/Minglink/dsh-infinite-gen-n/releases"><img src="./badges/dsh-infinite-gen-n-release.svg" alt="Infinite Gen N release" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/dsh-infinite-gen-5">無限五代 · IG5</a></h3>
       <p>1 コア 4 ホスト対応のフルオート AI リバースエンジニアリングワークベンチ &amp; MCP サーバー（DSH / Claude Code / Antigravity / Codex）：44 解析ツールと 10 タブ Pro RE IDE により Ghidra・内蔵 <code>xdec</code>・ヘッドレス x64dbg・Unicorn 自動アンパックを統合。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/dsh-infinite-gen-5?style=flat-square" alt="IG5 primary language" />
-        <a href="https://github.com/Minglink/dsh-infinite-gen-5/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-infinite-gen-5?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="IG5 stars" /></a>
-        <a href="https://github.com/Minglink/dsh-infinite-gen-5/network/members"><img src="https://img.shields.io/github/forks/Minglink/dsh-infinite-gen-5?style=flat-square&amp;label=Forks&amp;color=57606a" alt="IG5 forks" /></a>
-        <a href="https://github.com/Minglink/dsh-infinite-gen-5/releases"><img src="https://img.shields.io/github/v/release/Minglink/dsh-infinite-gen-5?style=flat-square&amp;color=0ea5e9" alt="IG5 release" /></a>
+        <img src="./badges/dsh-infinite-gen-5-lang.svg" alt="IG5 primary language" />
+        <a href="https://github.com/Minglink/dsh-infinite-gen-5/stargazers"><img src="./badges/dsh-infinite-gen-5-stars.svg" alt="IG5 stars" /></a>
+        <a href="https://github.com/Minglink/dsh-infinite-gen-5/network/members"><img src="./badges/dsh-infinite-gen-5-forks.svg" alt="IG5 forks" /></a>
+        <a href="https://github.com/Minglink/dsh-infinite-gen-5/releases"><img src="./badges/dsh-infinite-gen-5-release.svg" alt="IG5 release" /></a>
       </p>
     </td>
   </tr>
@@ -73,20 +73,20 @@
       <h3><a href="https://github.com/Minglink/dsh-jailbreak-workflow">DSH 破甲ワークフロー</a></h3>
       <p>クロスホスト対応（DSH / Antigravity / Claude Code / Codex / Grok）の可視化ソフトワークフロー・多アーキテクチャ破甲研究エンジン。「破甲制作 v4」内蔵、<code>.wf.zip</code>・ライブキャンバス・二層自動更新・SHA-256 検証同期に対応。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/dsh-jailbreak-workflow?style=flat-square" alt="Workflow plugin primary language" />
-        <a href="https://github.com/Minglink/dsh-jailbreak-workflow/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow plugin stars" /></a>
-        <a href="https://github.com/Minglink/dsh-jailbreak-workflow/network/members"><img src="https://img.shields.io/github/forks/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Forks&amp;color=57606a" alt="Workflow plugin forks" /></a>
-        <a href="https://github.com/Minglink/dsh-jailbreak-workflow/releases"><img src="https://img.shields.io/github/v/release/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;color=0ea5e9" alt="Workflow plugin release" /></a>
+        <img src="./badges/dsh-jailbreak-workflow-lang.svg" alt="Workflow plugin primary language" />
+        <a href="https://github.com/Minglink/dsh-jailbreak-workflow/stargazers"><img src="./badges/dsh-jailbreak-workflow-stars.svg" alt="Workflow plugin stars" /></a>
+        <a href="https://github.com/Minglink/dsh-jailbreak-workflow/network/members"><img src="./badges/dsh-jailbreak-workflow-forks.svg" alt="Workflow plugin forks" /></a>
+        <a href="https://github.com/Minglink/dsh-jailbreak-workflow/releases"><img src="./badges/dsh-jailbreak-workflow-release.svg" alt="Workflow plugin release" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/Antigravity-jailbreak">無限N代 · Antigravity</a></h3>
       <p>Antigravity 2.42.0+（Win / macOS / <code>agy</code> CLI 自動再アンカー対応）向けオープンソース非商用破甲システム。7 層アーマー、ジャッジ再アンカー、ゼロ遅延ストリーミング、ウォッチドッグ自己修復、可逆ワンクリック導入を提供。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/Antigravity-jailbreak?style=flat-square" alt="Antigravity jailbreak primary language" />
-        <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="https://img.shields.io/github/stars/Minglink/Antigravity-jailbreak?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Antigravity jailbreak stars" /></a>
-        <a href="https://github.com/Minglink/Antigravity-jailbreak/network/members"><img src="https://img.shields.io/github/forks/Minglink/Antigravity-jailbreak?style=flat-square&amp;label=Forks&amp;color=57606a" alt="Antigravity jailbreak forks" /></a>
-        <a href="https://github.com/Minglink/Antigravity-jailbreak/releases"><img src="https://img.shields.io/github/v/release/Minglink/Antigravity-jailbreak?style=flat-square&amp;color=0ea5e9" alt="Antigravity jailbreak release" /></a>
+        <img src="./badges/Antigravity-jailbreak-lang.svg" alt="Antigravity jailbreak primary language" />
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="./badges/Antigravity-jailbreak-stars.svg" alt="Antigravity jailbreak stars" /></a>
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/network/members"><img src="./badges/Antigravity-jailbreak-forks.svg" alt="Antigravity jailbreak forks" /></a>
+        <a href="https://github.com/Minglink/Antigravity-jailbreak/releases"><img src="./badges/Antigravity-jailbreak-release.svg" alt="Antigravity jailbreak release" /></a>
       </p>
     </td>
   </tr>
@@ -95,19 +95,19 @@
       <h3><a href="https://github.com/Minglink/dsh-workflows">DSH 破甲ワークフローコレクション</a></h3>
       <p>あらゆる LLM 向けの <code>.wf.zip</code> 破甲・境界研究パック集（公式 7 パック＋90 本以上の arXiv 論文アーカイブ＋<code>catalog.json</code> 自動更新フィード）。<code>dsh-jailbreak-workflow</code> と双方向連携。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/dsh-workflows?style=flat-square" alt="Workflow collection primary language" />
-        <a href="https://github.com/Minglink/dsh-workflows/stargazers"><img src="https://img.shields.io/github/stars/Minglink/dsh-workflows?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Workflow collection stars" /></a>
-        <a href="https://github.com/Minglink/dsh-workflows/network/members"><img src="https://img.shields.io/github/forks/Minglink/dsh-workflows?style=flat-square&amp;label=Forks&amp;color=57606a" alt="Workflow collection forks" /></a>
+        <img src="./badges/dsh-workflows-lang.svg" alt="Workflow collection primary language" />
+        <a href="https://github.com/Minglink/dsh-workflows/stargazers"><img src="./badges/dsh-workflows-stars.svg" alt="Workflow collection stars" /></a>
+        <a href="https://github.com/Minglink/dsh-workflows/network/members"><img src="./badges/dsh-workflows-forks.svg" alt="Workflow collection forks" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/hark-agent-mobile">Hark Agent Mobile</a></h3>
       <p>モバイル向け自律 AI エージェント OS。独立した Alpine Linux PRoot 端末環境、カスタムシステムプロンプト注入、タスク計画、ツール呼び出し、マルチサブエージェント（MoA）協調を搭載。</p>
       <p>
-        <img src="https://img.shields.io/github/languages/top/Minglink/hark-agent-mobile?style=flat-square" alt="Hark primary language" />
-        <a href="https://github.com/Minglink/hark-agent-mobile/stargazers"><img src="https://img.shields.io/github/stars/Minglink/hark-agent-mobile?style=flat-square&amp;label=Stars&amp;color=bf8700" alt="Hark stars" /></a>
-        <a href="https://github.com/Minglink/hark-agent-mobile/network/members"><img src="https://img.shields.io/github/forks/Minglink/hark-agent-mobile?style=flat-square&amp;label=Forks&amp;color=57606a" alt="Hark forks" /></a>
-        <a href="https://github.com/Minglink/hark-agent-mobile/releases"><img src="https://img.shields.io/github/v/release/Minglink/hark-agent-mobile?style=flat-square&amp;color=0ea5e9" alt="Hark release" /></a>
+        <img src="./badges/hark-agent-mobile-lang.svg" alt="Hark primary language" />
+        <a href="https://github.com/Minglink/hark-agent-mobile/stargazers"><img src="./badges/hark-agent-mobile-stars.svg" alt="Hark stars" /></a>
+        <a href="https://github.com/Minglink/hark-agent-mobile/network/members"><img src="./badges/hark-agent-mobile-forks.svg" alt="Hark forks" /></a>
+        <a href="https://github.com/Minglink/hark-agent-mobile/releases"><img src="./badges/hark-agent-mobile-release.svg" alt="Hark release" /></a>
       </p>
     </td>
   </tr>
@@ -118,38 +118,38 @@
 ## Toolbox
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=000" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=fff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=fff" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-417E38?style=flat-square&amp;logo=nodedotjs&amp;logoColor=fff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Electron-2B2E3A?style=flat-square&amp;logo=electron&amp;logoColor=9FEAF9" alt="Electron" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=fff" alt="SQLite" />
+  <img src="./badges/tech-javascript.svg" alt="JavaScript" />
+  <img src="./badges/tech-typescript.svg" alt="TypeScript" />
+  <img src="./badges/tech-python.svg" alt="Python" />
+  <img src="./badges/tech-nodejs.svg" alt="Node.js" />
+  <img src="./badges/tech-electron.svg" alt="Electron" />
+  <img src="./badges/tech-sqlite.svg" alt="SQLite" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/DeepSeek_Harness-4D6BFE?style=flat-square" alt="DeepSeek Harness" />
-  <img src="https://img.shields.io/badge/Google_Antigravity-2563EB?style=flat-square" alt="Google Antigravity" />
-  <img src="https://img.shields.io/badge/Claude_Code_%26_Codex-7C3AED?style=flat-square" alt="Claude Code and Codex" />
-  <img src="https://img.shields.io/badge/MCP-SEP--1865-06B6D4?style=flat-square" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/Ghidra-9B1C31?style=flat-square" alt="Ghidra" />
-  <img src="https://img.shields.io/badge/x64dbg-174EA6?style=flat-square" alt="x64dbg" />
-  <img src="https://img.shields.io/badge/Unicorn-6E40C9?style=flat-square" alt="Unicorn" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=fff" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=fff" alt="GitHub" />
+  <img src="./badges/tech-dsh.svg" alt="DeepSeek Harness" />
+  <img src="./badges/tech-antigravity.svg" alt="Google Antigravity" />
+  <img src="./badges/tech-claude-codex.svg" alt="Claude Code and Codex" />
+  <img src="./badges/tech-mcp.svg" alt="Model Context Protocol" />
+  <img src="./badges/tech-ghidra.svg" alt="Ghidra" />
+  <img src="./badges/tech-x64dbg.svg" alt="x64dbg" />
+  <img src="./badges/tech-unicorn.svg" alt="Unicorn" />
+  <img src="./badges/tech-git.svg" alt="Git" />
+  <img src="./badges/tech-github.svg" alt="GitHub" />
 </p>
 
 ## Repository Snapshot
 
 <p>
-  <a href="https://github.com/Minglink/dsh-infinite-gen-n/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-infinite-gen-n?style=flat-square&amp;label=Infinite-Gen-N&amp;color=0969da" alt="Infinite Gen N latest commit" /></a>
-  <a href="https://github.com/Minglink/dsh-infinite-gen-5/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-infinite-gen-5?style=flat-square&amp;label=IG5&amp;color=0969da" alt="IG5 latest commit" /></a>
-  <a href="https://github.com/Minglink/dsh-jailbreak-workflow/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-jailbreak-workflow?style=flat-square&amp;label=Jailbreak-Workflow&amp;color=0969da" alt="Workflow latest commit" /></a>
-  <a href="https://github.com/Minglink/Antigravity-jailbreak/commits"><img src="https://img.shields.io/github/last-commit/Minglink/Antigravity-jailbreak?style=flat-square&amp;label=Antigravity-Jailbreak&amp;color=0969da" alt="Antigravity jailbreak latest commit" /></a>
-  <a href="https://github.com/Minglink/dsh-workflows/commits"><img src="https://img.shields.io/github/last-commit/Minglink/dsh-workflows?style=flat-square&amp;label=Workflow-Packs&amp;color=0969da" alt="Workflow packs latest commit" /></a>
-  <a href="https://github.com/Minglink/hark-agent-mobile/commits"><img src="https://img.shields.io/github/last-commit/Minglink/hark-agent-mobile?style=flat-square&amp;label=Hark-Mobile&amp;color=0969da" alt="Hark Mobile latest commit" /></a>
+  <a href="https://github.com/Minglink/dsh-infinite-gen-n/commits"><img src="./badges/dsh-infinite-gen-n-commit.svg" alt="Infinite Gen N latest commit" /></a>
+  <a href="https://github.com/Minglink/dsh-infinite-gen-5/commits"><img src="./badges/dsh-infinite-gen-5-commit.svg" alt="IG5 latest commit" /></a>
+  <a href="https://github.com/Minglink/dsh-jailbreak-workflow/commits"><img src="./badges/dsh-jailbreak-workflow-commit.svg" alt="Workflow latest commit" /></a>
+  <a href="https://github.com/Minglink/Antigravity-jailbreak/commits"><img src="./badges/Antigravity-jailbreak-commit.svg" alt="Antigravity jailbreak latest commit" /></a>
+  <a href="https://github.com/Minglink/dsh-workflows/commits"><img src="./badges/dsh-workflows-commit.svg" alt="Workflow packs latest commit" /></a>
+  <a href="https://github.com/Minglink/hark-agent-mobile/commits"><img src="./badges/hark-agent-mobile-commit.svg" alt="Hark Mobile latest commit" /></a>
 </p>
 
-<sub>バッジは Shields.io により公開 GitHub データからリアルタイム生成されます。詳細は各リポジトリをご確認ください。</sub>
+<sub>バッジは GitHub Actions により公開 GitHub API からローカル SVG として自動生成されます（外部プロキシのタイムアウトを回避）。詳細は各リポジトリをご確認ください。</sub>
 
 ---
 

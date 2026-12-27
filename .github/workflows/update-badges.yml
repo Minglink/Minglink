@@ -1,0 +1,39 @@
+name: Update Profile Badges
+
+on:
+  schedule:
+    # Refresh every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-badges:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate SVG badges from GitHub API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_badges.py
+
+      - name: Commit updated badges if changed
+        run: |
+          if [ -n "$(git status --porcelain badges/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add badges/
+            git commit -m "chore(badges): refresh GitHub stats badges"
+            git push
+          else
+            echo "No badge changes detected."
+          fi
