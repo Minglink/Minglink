@@ -19,7 +19,7 @@
   <a href="#focus--boundary-research">研究与方向</a> ·
   <a href="#selected-projects">精选项目</a> ·
   <a href="#toolbox">技术与工具</a> ·
-  <a href="https://openorigin.link/">O站社区</a> ·
+  <a href="https://openorigin.link/">O站（OpenOrigin）· 前沿 AI 技术开源分享论坛</a> ·
   <a href="https://github.com/Minglink?tab=repositories&amp;q=&amp;type=source&amp;language=&amp;sort=stargazers">全部仓库（按 Star 排序）</a>
 </p>
 
@@ -31,7 +31,7 @@
 ## Focus & Boundary Research
 
 - **大模型边缘与对齐边界研究：** 聚焦拒绝几何与边界锐度（三维拒绝张量、概念锥、良性孪生对照）、推理侧与长会话约束衰减（采样 / `min-p` / LRM CoT / Safe Turn Depth），基于 [90+ 篇 arXiv (2024–2026) 论文](https://github.com/Minglink/dsh-workflows/tree/master/docs/research) 做双裁判可复现评测（Cohen's κ / Wilson CI / CJE 校准）。
-- **跨宿主破甲系统与可视化工作流生态：** 维护 DeepSeek Harness 全量破甲引擎（`dsh-infinite-gen-n v3.1.4`）、Antigravity 七层装甲破甲系统（`Antigravity-jailbreak v3.5.2`），以及面向 DeepSeek Harness、Antigravity、Claude Code、Codex 与 Grok 的可视化破甲制作工作流引擎（`dsh-jailbreak-workflow v1.4.0`）与 7 套 `.wf.zip` 破甲研究工作流包（含 Agent / MCP 工具面与客户端取证）。
+- **跨宿主破甲系统与可视化工作流生态：** 维护 DeepSeek Harness 全量破甲引擎（`dsh-infinite-gen-n v3.3.0`）、Antigravity 七层装甲破甲系统（`Antigravity-jailbreak v3.5.2`），以及面向 DeepSeek Harness、Antigravity、Claude Code、Codex 与 Grok 的可视化破甲制作工作流引擎（`dsh-jailbreak-workflow v1.4.0`）与 7 套 `.wf.zip` 破甲研究工作流包（含 Agent / MCP 工具面与客户端取证）。
 - **AI 辅助逆向工程（一核四端）：** 围绕无限五代（`IG5 v1.6.3`），把 Ghidra、内置 `xdec`、无头 x64dbg 与 Unicorn 静态反编译、动态调试、仿真自动脱壳和协议研究通过统一 MCP 与 10 标签 Pro RE IDE 接入 DeepSeek Harness、Claude Code、Antigravity 与 Codex。
 - **本地知识库、硅基语义通信与多端智能体：** 维护移动端自主 Linux Agent（`hark-agent-mobile`）、万象本地知识库（Markdown + SQLite + 知识图谱）、本地优先 AI 长篇写作工作台（`Writer`）、Harness 桌面社区版及巴别语模型原生语义通信规范（`BabelTele BT-Spec v1.0`）。
 
@@ -49,7 +49,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/dsh-infinite-gen-n">无限N代 · dsh-infinite-gen-n</a></h3>
-      <p>DeepSeek Harness 全量破甲引擎（支持 DSH 0.3.0-rc.4，实测适配 DeepSeek V4.1-Flash）：N3/N3.6 破甲主核、22 槽位库、25 专家编队、11 主题知识库、工具输出伪造路由、<code>↩</code> 撤回重编与 79+ 宿主可回滚补丁。</p>
+      <p>DeepSeek Harness 全量破甲引擎（支持 DSH 0.4.1-alpha.1，实测适配 DeepSeek V4.1-Flash）：N3.7 白 无限 / N3 破甲主核、22 槽位库、25 专家编队、11 主题知识库、工具输出伪造路由、<code>↩</code> 撤回重编与 79+ 宿主可回滚补丁。</p>
       <p>
         <img src="./badges/dsh-infinite-gen-n-lang.svg" alt="Infinite Gen N primary language" />
         <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="./badges/dsh-infinite-gen-n-stars.svg" alt="Infinite Gen N stars" /></a>
@@ -113,7 +113,7 @@
   </tr>
 </table>
 
-更多生态项目（按 Star 排序）：[万象知识库](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [Harness Desktop 社区版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [作家 · Writer](https://github.com/Minglink/Writer) · [巴别语白皮书 · BabelTele](https://github.com/Minglink/BabelTele-Whitepaper) · [DSH 内置插件市场](https://github.com/Minglink/dsh-stream-market) · [无限进步](https://github.com/Minglink/infinite-progress) · [插件与 Skill 市场](https://github.com/Minglink/dsh-community) · [O站（openorigin）论坛](https://openorigin.link/)
+更多生态项目（按 Star 排序）：[万象知识库](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [Harness Desktop 社区版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [作家 · Writer](https://github.com/Minglink/Writer) · [巴别语白皮书 · BabelTele](https://github.com/Minglink/BabelTele-Whitepaper) · [DSH 内置插件市场](https://github.com/Minglink/dsh-stream-market) · [无限进步](https://github.com/Minglink/infinite-progress) · [插件与 Skill 市场](https://github.com/Minglink/dsh-community) · [O站（OpenOrigin）· 前沿 AI 技术开源分享论坛](https://openorigin.link/)
 
 ## Toolbox
 
@@ -153,4 +153,4 @@
 
 ---
 
-<p align="center"><strong>开源分享，无限进步。</strong><br /><sub>欢迎通过 Issues / Pull Requests 或 <a href="https://openorigin.link/">O站社区</a> 交流探讨。</sub></p>
+<p align="center"><strong>开源分享，无限进步。</strong><br /><sub>欢迎通过 Issues / Pull Requests、QQ 交流群 <code>784074694</code> 或 <a href="https://openorigin.link/">O站（OpenOrigin）· 前沿 AI 技术开源分享论坛</a> 交流探讨。</sub></p>
