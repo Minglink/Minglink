@@ -31,8 +31,8 @@
 ## Focus & Boundary Research
 
 - **LLM エッジ・アライメント境界研究：** 拒否ジオメトリと境界鋭度（3 次元拒否テンソル・コンセプトコーン・良性ツイン対照）、推論設定・長会話での制約減衰（サンプリング / `min-p` / LRM CoT / Safe Turn Depth）、および [90 本以上の arXiv 論文（2024–2026）](https://github.com/Minglink/dsh-workflows/tree/master/docs/research) に基づく二重ジャッジ再現評価（Cohen's κ / Wilson CI / CJE 校正）。
-- **クロスホスト破甲システム &amp; ワークフロー連携：** DeepSeek Harness 向け破甲エンジン（`dsh-infinite-gen-n v3.1.4`）、Antigravity 向け 7 層アーマー破甲システム（`Antigravity-jailbreak v3.5.2`）、および DeepSeek Harness / Antigravity / Claude Code / Codex / Grok 対応の可視化破甲ワークフローエンジン（`dsh-jailbreak-workflow v1.4.0`）と公式 7 パック（`.wf.zip`、Agent/MCP 監査・クライアント解析含む）を保守。
-- **AI 支援リバースエンジニアリング（1 コア 4 ホスト）：** 無限五代（`IG5 v1.6.3`）を中心に、Ghidra・内蔵 `xdec`・ヘッドレス x64dbg・Unicorn 自動アンパックを統合 MCP と 10 タブ Pro RE IDE で DeepSeek Harness / Claude Code / Antigravity / Codex へ接続。
+- **クロスホスト破甲システム &amp; ワークフロー連携：** DeepSeek Harness 向け破甲エンジン（`dsh-infinite-gen-n v3.3.3`）、Antigravity 向け 7 層アーマー破甲システム（`Antigravity-jailbreak v4.0.8`）、および DeepSeek Harness / Antigravity / Claude Code / Codex / Grok 対応の可視化破甲ワークフローエンジン（`dsh-jailbreak-workflow v1.4.0`）と公式 7 パック（`.wf.zip`、Agent/MCP 監査・クライアント解析含む）を保守。
+- **AI 支援リバースエンジニアリング（1 コア 4 ホスト）：** 無限五代（`IG5 v1.7.2`）を中心に、Ghidra・内蔵 `xdec`・ヘッドレス x64dbg・Unicorn 自動アンパックを統合 MCP と 10 タブ Pro RE IDE で DeepSeek Harness / Claude Code / Antigravity / Codex へ接続。
 - **ローカルナレッジ・意味通信規格 &amp; マルチデバイスエージェント：** モバイル自律 Linux エージェント（`hark-agent-mobile`）、万象ナレッジベース（SQLite＋ナレッジグラフ）、ローカルファースト長編執筆 AI スタジオ（`Writer`）、Harness Desktop コミュニティ版、およびモデルネイティブ高密度意味通信仕様（`BabelTele BT-Spec v1.0`）を開発。
 
 ## Selected Writing
@@ -49,7 +49,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/dsh-infinite-gen-n">無限N代 · dsh-infinite-gen-n</a></h3>
-      <p>DeepSeek Harness 向けフルスタック破甲エンジン（DSH 0.3.0-rc.4・DeepSeek V4.1-Flash 実測対応）：N3/N3.6 コア、22 スロット、25 エキスパート編隊、11 分野ナレッジ、ツール出力スプーフィング、<code>↩</code> 取り消し再編集、79+ 可逆ホストパッチを搭載。</p>
+      <p>DeepSeek Harness 向けフルスタック破甲エンジン（DSH 0.4.1-alpha.1・DeepSeek V4.1-Flash 実測対応）：N3.7.1 / N3 コア、22 スロット、25 エキスパート編隊、11 分野ナレッジ、ツール出力スプーフィング、<code>↩</code> 取り消し再編集、79+ 可逆ホストパッチを搭載。</p>
       <p>
         <img src="./badges/dsh-infinite-gen-n-lang.svg" alt="Infinite Gen N primary language" />
         <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="./badges/dsh-infinite-gen-n-stars.svg" alt="Infinite Gen N stars" /></a>
@@ -81,7 +81,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/Antigravity-jailbreak">無限N代 · Antigravity</a></h3>
-      <p>Antigravity 2.42.0+（Win / macOS / <code>agy</code> CLI 自動再アンカー対応）向けオープンソース非商用破甲システム。7 層アーマー、ジャッジ再アンカー、ゼロ遅延ストリーミング、ウォッチドッグ自己修復、可逆ワンクリック導入を提供。</p>
+      <p>Antigravity 2.43.1+（Win / macOS / <code>agy</code> CLI 自動再アンカー対応）向けオープンソース非商用破甲システム。7 層アーマー、ジャッジ再アンカー、ゼロ遅延ストリーミング、ウォッチドッグ自己修復、可逆ワンクリック導入を提供。</p>
       <p>
         <img src="./badges/Antigravity-jailbreak-lang.svg" alt="Antigravity jailbreak primary language" />
         <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="./badges/Antigravity-jailbreak-stars.svg" alt="Antigravity jailbreak stars" /></a>
@@ -113,7 +113,7 @@
   </tr>
 </table>
 
-その他のプロジェクト（Star 順）：[万象ナレッジベース](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [Harness Desktop コミュニティ版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [Writer AI 執筆スタジオ](https://github.com/Minglink/Writer) · [BabelTele ホワイトペーパー](https://github.com/Minglink/BabelTele-Whitepaper) · [DSH 内蔵マーケット](https://github.com/Minglink/dsh-stream-market) · [無限進歩](https://github.com/Minglink/infinite-progress) · [プラグイン &amp; Skill マーケット](https://github.com/Minglink/dsh-community) · [OpenOrigin フォーラム](https://openorigin.link/)
+その他のプロジェクト（Star 順）：[万象ナレッジベース](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [Writer AI 執筆スタジオ](https://github.com/Minglink/Writer) · [Harness Desktop コミュニティ版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [BabelTele ホワイトペーパー](https://github.com/Minglink/BabelTele-Whitepaper) · [GPTauto](https://github.com/Minglink/gptauto) · [無限進歩](https://github.com/Minglink/infinite-progress) · [DSH 内蔵マーケット](https://github.com/Minglink/dsh-stream-market) · [LLM 境界研究：攻と防](https://github.com/Minglink/LLM-Edge-Research-Attack-and-Defense) · [OpenOrigin フォーラム](https://openorigin.link/)
 
 ## Toolbox
 

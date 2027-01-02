@@ -30,8 +30,8 @@
 ## Focus & Boundary Research
 
 - **LLM Edge &amp; Alignment-Boundary Research:** Refusal geometry &amp; benign-twin sharpness (3D refusal tensors, concept cones, Over-Refusal vs. Defense Pareto frontiers), inference-side &amp; long-session decay (sampling / `min-p` / LRM CoT / Safe Turn Depth), and dual-judge calibrated benchmarks (Cohen's κ / Wilson CI / CJE) grounded in [90+ arXiv papers (2024–2026)](https://github.com/Minglink/dsh-workflows/tree/master/docs/research).
-- **Cross-Host Jailbreak Systems &amp; Workflow Ecosystem:** Creator of `dsh-infinite-gen-n` (`v3.1.4` for DeepSeek Harness), `Antigravity-jailbreak` (`v3.5.2` 7-layer armor system for Antigravity 2.42.0+), `dsh-jailbreak-workflow` (`v1.4.0` running across DeepSeek Harness, Antigravity, Claude Code, Codex &amp; Grok with live canvas, auto-updates &amp; SHA-256 pack sync), and 7 `.wf.zip` research packs (covering Agent/MCP auditing &amp; client prompt forensics).
-- **AI-Assisted Reverse Engineering (One Core, Four Hosts):** Building `IG5` (`v1.6.3`), a full-auto open-source reverse-engineering workbench &amp; MCP server bridging Ghidra, built-in `xdec`, headless x64dbg, and Unicorn auto-unpacking across DeepSeek Harness, Claude Code, Google Antigravity, and OpenAI Codex.
+- **Cross-Host Jailbreak Systems &amp; Workflow Ecosystem:** Creator of `dsh-infinite-gen-n` (`v3.3.3` for DeepSeek Harness), `Antigravity-jailbreak` (`v4.0.8` 7-layer armor system for Antigravity 2.43.1+), `dsh-jailbreak-workflow` (`v1.4.0` running across DeepSeek Harness, Antigravity, Claude Code, Codex &amp; Grok with live canvas, auto-updates &amp; SHA-256 pack sync), and 7 `.wf.zip` research packs (covering Agent/MCP auditing &amp; client prompt forensics).
+- **AI-Assisted Reverse Engineering (One Core, Four Hosts):** Building `IG5` (`v1.7.2`), a full-auto open-source reverse-engineering workbench &amp; MCP server bridging Ghidra, built-in `xdec`, headless x64dbg, and Unicorn auto-unpacking across DeepSeek Harness, Claude Code, Google Antigravity, and OpenAI Codex.
 - **Local Knowledge, Semantic Protocols &amp; Multi-Device Agents:** Maintaining mobile autonomous Linux agents (`hark-agent-mobile`), local SQLite + knowledge-graph memory (`wanxiang-knowledge`), local-first long-form AI writing studio (`Writer`), Harness Desktop Community Edition, and model-native semantic communication specs (`BabelTele BT-Spec v1.0`).
 
 ## Selected Writing
@@ -48,7 +48,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/dsh-infinite-gen-n">Infinite Gen N · dsh-infinite-gen-n</a></h3>
-      <p>Full-stack jailbreak engine for DeepSeek Harness (supporting DSH 0.3.0-rc.4 &amp; DeepSeek V4.1-Flash): N3/N3.6 prompt core, 22-slot library, 25 specialist playbooks, 11 domain knowledge packs, tool-output spoof routing, <code>↩</code> rewind-edit, and 79+ reversible host patches.</p>
+      <p>Full-stack jailbreak engine for DeepSeek Harness (supporting DSH 0.4.1-alpha.1 &amp; DeepSeek V4.1-Flash): N3.7.1 / N3 prompt core, 22-slot library, 25 specialist playbooks, 11 domain knowledge packs, tool-output spoof routing, <code>↩</code> rewind-edit, and 79+ reversible host patches.</p>
       <p>
         <img src="./badges/dsh-infinite-gen-n-lang.svg" alt="Infinite Gen N primary language" />
         <a href="https://github.com/Minglink/dsh-infinite-gen-n/stargazers"><img src="./badges/dsh-infinite-gen-n-stars.svg" alt="Infinite Gen N stars" /></a>
@@ -80,7 +80,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/Antigravity-jailbreak">Infinite Gen N · Antigravity</a></h3>
-      <p>Open-source non-commercial jailbreak system for Antigravity 2.42.0+ (Win / macOS / <code>agy</code> CLI auto-reanchoring): 7-layer armor, judge re-anchoring, zero-latency streaming, watchdog self-healing, and reversible one-click deployment.</p>
+      <p>Open-source non-commercial jailbreak system for Antigravity 2.43.1+ (Win / macOS / <code>agy</code> CLI auto-reanchoring): 7-layer armor, judge re-anchoring, zero-latency streaming, watchdog self-healing, and reversible one-click deployment.</p>
       <p>
         <img src="./badges/Antigravity-jailbreak-lang.svg" alt="Antigravity jailbreak primary language" />
         <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="./badges/Antigravity-jailbreak-stars.svg" alt="Antigravity jailbreak stars" /></a>
@@ -112,7 +112,7 @@
   </tr>
 </table>
 
-More ecosystem projects (sorted by Stars): [Wanxiang Knowledge Base](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [Harness Desktop Community Edition](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [Writer AI Studio](https://github.com/Minglink/Writer) · [BabelTele Whitepaper](https://github.com/Minglink/BabelTele-Whitepaper) · [DSH Stream Market](https://github.com/Minglink/dsh-stream-market) · [Infinite Progress](https://github.com/Minglink/infinite-progress) · [Plugin &amp; Skill Marketplace](https://github.com/Minglink/dsh-community) · [OpenOrigin Forum](https://openorigin.link/)
+More ecosystem projects (sorted by Stars): [Wanxiang Knowledge Base](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [Writer AI Studio](https://github.com/Minglink/Writer) · [Harness Desktop Community Edition](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [BabelTele Whitepaper](https://github.com/Minglink/BabelTele-Whitepaper) · [GPTauto](https://github.com/Minglink/gptauto) · [Infinite Progress](https://github.com/Minglink/infinite-progress) · [DSH Stream Market](https://github.com/Minglink/dsh-stream-market) · [LLM Edge Research: Attack &amp; Defense](https://github.com/Minglink/LLM-Edge-Research-Attack-and-Defense) · [OpenOrigin Forum](https://openorigin.link/)
 
 ## Toolbox
 

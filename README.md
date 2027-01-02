@@ -31,8 +31,8 @@
 ## Focus & Boundary Research
 
 - **大模型边缘与对齐边界研究：** 聚焦拒绝几何与边界锐度（三维拒绝张量、概念锥、良性孪生对照）、推理侧与长会话约束衰减（采样 / `min-p` / LRM CoT / Safe Turn Depth），基于 [90+ 篇 arXiv (2024–2026) 论文](https://github.com/Minglink/dsh-workflows/tree/master/docs/research) 做双裁判可复现评测（Cohen's κ / Wilson CI / CJE 校准）。
-- **跨宿主破甲系统与可视化工作流生态：** 维护 DeepSeek Harness 全量破甲引擎（`dsh-infinite-gen-n v3.3.3`）、Antigravity 七层装甲破甲系统（`Antigravity-jailbreak v3.5.2`），以及面向 DeepSeek Harness、Antigravity、Claude Code、Codex 与 Grok 的可视化破甲制作工作流引擎（`dsh-jailbreak-workflow v1.4.0`）与 7 套 `.wf.zip` 破甲研究工作流包（含 Agent / MCP 工具面与客户端取证）。
-- **AI 辅助逆向工程（一核四端）：** 围绕无限五代（`IG5 v1.6.3`），把 Ghidra、内置 `xdec`、无头 x64dbg 与 Unicorn 静态反编译、动态调试、仿真自动脱壳和协议研究通过统一 MCP 与 10 标签 Pro RE IDE 接入 DeepSeek Harness、Claude Code、Antigravity 与 Codex。
+- **跨宿主破甲系统与可视化工作流生态：** 维护 DeepSeek Harness 全量破甲引擎（`dsh-infinite-gen-n v3.3.3`）、Antigravity 七层装甲破甲系统（`Antigravity-jailbreak v4.0.8`），以及面向 DeepSeek Harness、Antigravity、Claude Code、Codex 与 Grok 的可视化破甲制作工作流引擎（`dsh-jailbreak-workflow v1.4.0`）与 7 套 `.wf.zip` 破甲研究工作流包（含 Agent / MCP 工具面与客户端取证）。
+- **AI 辅助逆向工程（一核四端）：** 围绕无限五代（`IG5 v1.7.2`），把 Ghidra、内置 `xdec`、无头 x64dbg 与 Unicorn 静态反编译、动态调试、仿真自动脱壳和协议研究通过统一 MCP 与 10 标签 Pro RE IDE 接入 DeepSeek Harness、Claude Code、Antigravity 与 Codex。
 - **本地知识库、硅基语义通信与多端智能体：** 维护移动端自主 Linux Agent（`hark-agent-mobile`）、万象本地知识库（Markdown + SQLite + 知识图谱）、本地优先 AI 长篇写作工作台（`Writer`）、Harness 桌面社区版及巴别语模型原生语义通信规范（`BabelTele BT-Spec v1.0`）。
 
 ## Selected Writing
@@ -81,7 +81,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Minglink/Antigravity-jailbreak">无限N代 · 反重力破甲</a></h3>
-      <p>支持 Antigravity 2.42.0+（Win / macOS / <code>agy</code> CLI 自动重锚适配）的永久开源非商业破甲系统：七层装甲、判官重锚、零延迟流式与看门狗自愈，支持一键部署、无损回滚与平滑升级。</p>
+      <p>支持 Antigravity 2.43.1+（Win / macOS / <code>agy</code> CLI 自动重锚适配）的永久开源非商业破甲系统：七层装甲、判官重锚、零延迟流式与看门狗自愈，支持一键部署、无损回滚与平滑升级。</p>
       <p>
         <img src="./badges/Antigravity-jailbreak-lang.svg" alt="Antigravity jailbreak primary language" />
         <a href="https://github.com/Minglink/Antigravity-jailbreak/stargazers"><img src="./badges/Antigravity-jailbreak-stars.svg" alt="Antigravity jailbreak stars" /></a>
@@ -113,7 +113,7 @@
   </tr>
 </table>
 
-更多生态项目（按 Star 排序）：[万象知识库](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [Harness Desktop 社区版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [作家 · Writer](https://github.com/Minglink/Writer) · [巴别语白皮书 · BabelTele](https://github.com/Minglink/BabelTele-Whitepaper) · [DSH 内置插件市场](https://github.com/Minglink/dsh-stream-market) · [无限进步](https://github.com/Minglink/infinite-progress) · [插件与 Skill 市场](https://github.com/Minglink/dsh-community) · [O站（OpenOrigin）· 前沿 AI 技术开源分享论坛](https://openorigin.link/)
+更多生态项目（按 Star 排序）：[万象知识库](https://github.com/Minglink/wanxiang-knowledge) · [Automaticfree](https://github.com/Minglink/Automaticfree) · [作家 · Writer](https://github.com/Minglink/Writer) · [Harness Desktop 社区版](https://github.com/Minglink/DeepSeek-Harness-Desktop) · [巴别语白皮书 · BabelTele](https://github.com/Minglink/BabelTele-Whitepaper) · [GPTauto](https://github.com/Minglink/gptauto) · [无限进步](https://github.com/Minglink/infinite-progress) · [DSH 内置插件市场](https://github.com/Minglink/dsh-stream-market) · [大模型边缘研究——攻与防](https://github.com/Minglink/LLM-Edge-Research-Attack-and-Defense) · [O站（OpenOrigin）· 前沿 AI 技术开源分享论坛](https://openorigin.link/)
 
 ## Toolbox
 
